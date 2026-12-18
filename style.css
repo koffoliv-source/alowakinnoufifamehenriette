@@ -1,0 +1,2366 @@
+/* Palette Chic Rose harmonisée : crème rosé, blush poudré, rose framboise chic, rose satin et prune profond */
+:root {
+  --fond-creme-rose: #FDF8FA;
+  --fond-blush: #F6EBF0;
+  --bordure-rose: #EAD3DC;
+  --rose-chic: #9E3B5A;
+  --rose-fonce: #7D2944;
+  --rose-satin: #D88FA3;
+  --rose-clair: #F2BAC9;
+  --prune-profond: #2E1824;
+  --texte-secondaire: #5E424E;
+  --blanc: #FFFFFF;
+  --ombre-chic: 0 14px 34px rgba(158, 59, 90, 0.09);
+}
+
+/* Réglages de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fond-creme-rose);
+  color: var(--prune-profond);
+  line-height: 1.7;
+}
+
+/* --- En-tête & Navigation --- */
+.entete {
+  background-color: rgba(253, 248, 250, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bordure-rose);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navigation {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--prune-profond);
+}
+
+.logo-monogramme {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose-chic) 0%, var(--rose-fonce) 100%);
+  color: var(--blanc);
+  border: 1.5px solid var(--rose-clair);
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.logo-nom {
+  font-family: Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+.liens-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.liens-menu a {
+  text-decoration: none;
+  color: var(--texte-secondaire);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.liens-menu a:hover,
+.liens-menu a.lien-actif {
+  color: var(--rose-chic);
+  border-bottom-color: var(--rose-satin);
+}
+
+.bouton-menu {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--prune-profond);
+  cursor: pointer;
+}
+
+/* --- Section Accueil --- */
+.accueil {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 58px 24px 52px;
+}
+
+.conteneur-accueil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.accueil-texte {
+  flex: 1.3;
+}
+
+.etiquette-marque {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--prune-profond);
+  color: var(--fond-creme-rose);
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  border: 1px solid var(--rose-satin);
+}
+
+.point-statut {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--rose-clair);
+}
+
+.accueil-texte h1 {
+  font-family: Georgia, serif;
+  font-size: 2.8rem;
+  line-height: 1.15;
+  color: var(--prune-profond);
+  margin-bottom: 14px;
+}
+
+.metier {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+  margin-bottom: 18px;
+}
+
+.piliers-marque {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.piliers-marque span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--rose-fonce);
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure-rose);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.accroche {
+  font-size: 1rem;
+  color: var(--texte-secondaire);
+  margin-bottom: 30px;
+}
+
+.accueil-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.bouton {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--rose-chic) 0%, var(--rose-fonce) 100%);
+  color: var(--blanc);
+  padding: 13px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1.5px solid var(--rose-chic);
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.bouton:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 8px 20px rgba(158, 59, 90, 0.25);
+  transform: translateY(-2px);
+}
+
+.bouton-secondaire {
+  background: transparent;
+  color: var(--prune-profond);
+  border: 1.5px solid var(--rose-chic);
+}
+
+.bouton-secondaire:hover {
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  border-color: var(--rose-chic);
+}
+
+/* Cadre photo éditorial chic rose */
+.accueil-image {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+}
+
+.cadre-photo {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  background-color: var(--blanc);
+  border-radius: 26px;
+  border: 1.5px solid var(--rose-satin);
+  box-shadow: var(--ombre-chic);
+}
+
+.cadre-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 8%;
+  border-radius: 18px;
+  display: block;
+}
+
+.badge-photo {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, var(--rose-fonce) 100%);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.badge-photo strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 0.96rem;
+  color: var(--blanc);
+}
+
+.badge-photo span {
+  font-size: 0.82rem;
+  color: var(--rose-clair);
+  font-weight: 600;
+}
+
+/* Bandeau des 4 univers en prune profond & rose satin */
+.bandeau-univers {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 28px;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, #4A1C30 100%);
+  border-radius: 18px;
+  border: 1px solid var(--rose-satin);
+  box-shadow: var(--ombre-chic);
+}
+
+.univers-item {
+  padding-right: 14px;
+  border-right: 1px solid rgba(242, 186, 201, 0.25);
+}
+
+.univers-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.univers-numero {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--rose-clair);
+  margin-bottom: 4px;
+}
+
+.univers-item strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--blanc);
+  margin-bottom: 4px;
+}
+
+.univers-item p {
+  font-size: 0.86rem;
+  color: var(--fond-blush);
+  line-height: 1.5;
+}
+
+/* --- Styles généraux des sections --- */
+.section {
+  padding: 84px 24px;
+}
+
+.section-nude {
+  background-color: var(--fond-blush);
+}
+
+.conteneur-section {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.entete-section {
+  max-width: 780px;
+  margin-bottom: 40px;
+}
+
+.surtitre {
+  color: var(--rose-chic);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.titre-section {
+  font-family: Georgia, serif;
+  font-size: 2.25rem;
+  color: var(--prune-profond);
+  margin-bottom: 14px;
+}
+
+.intro-section {
+  color: var(--texte-secondaire);
+  font-size: 1.02rem;
+}
+
+.sous-titre-section {
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  color: var(--prune-profond);
+  margin: 52px 0 12px;
+}
+
+.sous-intro {
+  color: var(--texte-secondaire);
+  font-size: 0.96rem;
+  margin-bottom: 24px;
+}
+
+/* Apparition douce des sections */
+.js .section-animee {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.js .section-animee.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Grilles */
+.grille-deux-colonnes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.grille-trois-colonnes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.carte {
+  background-color: var(--blanc);
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid var(--bordure-rose);
+  box-shadow: var(--ombre-chic);
+}
+
+.entete-carte {
+  margin-bottom: 22px;
+}
+
+.icone-titre {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--blanc);
+  background-color: var(--rose-chic);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.carte h3 {
+  font-family: Georgia, serif;
+  font-size: 1.32rem;
+  color: var(--prune-profond);
+}
+
+/* Emplacements photos et galeries multi-images */
+.cadre-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid var(--rose-satin);
+  background-color: var(--fond-creme-rose);
+}
+
+.cadre-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.media-carte {
+  margin-bottom: 16px;
+}
+
+.grille-media-double {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.grille-media-triple {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.illustration-labo-grille {
+  margin-bottom: 22px;
+}
+
+.media-laureat {
+  margin-bottom: 18px;
+}
+
+.media-laureat .cadre-media {
+  border-color: var(--rose-clair);
+}
+
+.placeholder-media {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px 12px;
+  background-color: var(--fond-creme-rose);
+  border: 1.5px dashed var(--rose-satin);
+  border-radius: 12px;
+  min-height: 170px;
+}
+
+.placeholder-portrait {
+  min-height: 360px;
+  border-radius: 18px;
+}
+
+.placeholder-labo {
+  min-height: 210px;
+}
+
+.placeholder-certificat {
+  min-height: 145px;
+}
+
+.placeholder-aventure {
+  min-height: 185px;
+}
+
+.placeholder-media span {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 0.92rem;
+  color: var(--rose-chic);
+  margin-bottom: 4px;
+}
+
+.placeholder-media small {
+  font-size: 0.76rem;
+  color: var(--texte-secondaire);
+  word-break: break-all;
+}
+
+/* Frise chronologique */
+.frise-chronologique {
+  list-style: none;
+  border-left: 2px solid var(--rose-satin);
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.frise-chronologique li {
+  position: relative;
+}
+
+.frise-chronologique li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--rose-chic);
+  border: 2px solid var(--blanc);
+}
+
+.date-frise {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+  margin-bottom: 2px;
+}
+
+.frise-chronologique strong {
+  display: block;
+  color: var(--prune-profond);
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.frise-chronologique p {
+  color: var(--texte-secondaire);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* Tags de compétences */
+.carte-competence {
+  border-top: 3px solid var(--rose-chic);
+}
+
+.carte-competence h4 {
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--prune-profond);
+  margin-bottom: 16px;
+}
+
+.liste-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.liste-tags span {
+  font-size: 0.86rem;
+  color: var(--prune-profond);
+  background-color: var(--fond-creme-rose);
+  border: 1px solid var(--bordure-rose);
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Certificats en format horizontal soigné + badges d'accréditation */
+.carte-certificat {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.contenu-certificat .titre-media {
+  margin-top: 0;
+}
+
+.grille-certificats-badges {
+  margin-top: 24px;
+}
+
+.carte-certificat-badge {
+  padding: 24px;
+  border-top: 3px solid var(--rose-chic);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAEEF3 100%);
+}
+
+.sceau-certificat {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--blanc);
+  background-color: var(--rose-chic);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* Aventures & Terrain */
+.carte-terrain {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.carte-aventure {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.badge-aventure {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--rose-chic);
+  background-color: var(--fond-blush);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.aventure-contenu h4 {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  color: var(--prune-profond);
+  margin-bottom: 8px;
+}
+
+.aventure-contenu p {
+  font-size: 0.93rem;
+  color: var(--texte-secondaire);
+  line-height: 1.6;
+}
+
+.titre-media {
+  font-family: Georgia, serif;
+  font-size: 1.04rem;
+  color: var(--prune-profond);
+  margin: 14px 0 8px;
+  line-height: 1.35;
+}
+
+.description-media {
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+  line-height: 1.55;
+}
+
+/* --- Section Projets & Filtres --- */
+.filtres-projets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.bouton-filtre {
+  background-color: var(--blanc);
+  color: var(--prune-profond);
+  border: 1px solid var(--bordure-rose);
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.bouton-filtre:hover,
+.bouton-filtre.actif {
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  border-color: var(--rose-chic);
+}
+
+.grille-projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.carte-projet {
+  background-color: var(--blanc);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte-projet:hover {
+  transform: translateY(-4px);
+}
+
+.carte-projet.cache {
+  display: none;
+}
+
+/* Cartes larges (OriLing, Benin Legal Summit & Modèle Photo) */
+.projet-vedette {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAEEF3 100%);
+  border: 1.5px solid var(--rose-satin);
+  border-left: 5px solid var(--rose-chic);
+}
+
+.oriling-contenu {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.oriling-visuel {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid var(--rose-satin);
+  background-color: var(--blanc);
+}
+
+/* Carte Lauréate OpenLabs / NIIT Ghana 2021 mise en lumière */
+.projet-laureat {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, #6D2240 100%);
+  border: 1.5px solid var(--rose-clair);
+  border-left: 6px solid var(--rose-clair);
+  color: var(--fond-creme-rose);
+}
+
+.projet-laureat h3 {
+  color: var(--blanc);
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.projet-laureat p {
+  color: var(--fond-blush);
+}
+
+.projet-laureat .projet-bas {
+  border-top-color: rgba(242, 186, 201, 0.3);
+}
+
+.projet-laureat .detail-projet {
+  color: var(--rose-clair);
+}
+
+.badge-laureat {
+  background-color: var(--rose-clair);
+  color: var(--prune-profond);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Carte Crystal Language Institute mise en valeur */
+.carte-mise-en-avant {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FBF0F5 100%);
+  border: 1.5px solid var(--rose-satin);
+  border-top: 4px solid var(--rose-chic);
+}
+
+.projet-haut {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.numero-projet {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--rose-satin);
+}
+
+.badge-projet {
+  background-color: var(--fond-blush);
+  color: var(--rose-chic);
+  border: 1px solid var(--bordure-rose);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.carte-projet h3 {
+  margin-bottom: 12px;
+}
+
+.carte-projet p {
+  font-size: 0.96rem;
+  margin-bottom: 18px;
+}
+
+.carte-projet:not(.projet-laureat) p {
+  color: var(--texte-secondaire);
+}
+
+.projet-bas {
+  padding-top: 14px;
+  border-top: 1px solid var(--fond-blush);
+}
+
+.detail-projet {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+}
+
+/* --- Cadrages ciblés des portraits et photos --- */
+img[src*="luxopuncture.jpg"] {
+  object-position: center 30%;
+}
+
+img[src*="jci.jpg"],
+img[src*="soe-assana.jpg"],
+img[src*="soe-echanges.jpg"],
+img[src*="openlabs-trio.jpg"],
+img[src*="openlabs-culture.jpg"] {
+  object-position: center top;
+}
+
+img[src*="soe-groupe.jpg"] {
+  object-position: center 40%;
+}
+
+img[src*="uefc.jpg"],
+img[src*="uefc-portrait.jpg"],
+img[src*="uefc-rencontre.jpg"] {
+  object-position: center 18%;
+}
+
+img[src*="club-anglais.jpg"] {
+  object-position: center 82%;
+}
+
+img[src*="ambassadrice-caihong.jpg"],
+img[src*="caihong-contrat.jpg"],
+img[src*="speak-american-english.jpg"] {
+  object-position: center 15%;
+}
+
+img[src*="benin-legal-summit.jpg"] {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  display: block;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+img[src*="modele-photo.jpg"] {
+  object-position: center 45%;
+}
+
+img[src*="modele-gala.jpg"],
+img[src*="modele-bureau.jpg"] {
+  object-position: center 12%;
+}
+
+img[src*="aventure-togo.jpg"] {
+  object-position: center 12%;
+}
+
+img[src*="aventure-ghana.jpg"],
+img[src*="aventure-paris.jpg"] {
+  object-position: center 15%;
+}
+
+img[src*="aventure-suisse.jpg"] {
+  object-position: center 35%;
+}
+
+/* --- Affichage complet sans rognage pour logos, bannières, flyers, montages et certificats --- */
+img[src*="oriling-banniere.jpg"],
+img[src*="ambassadrice-crystal.jpg"],
+img[src*="rotaract-flyer.jpg"],
+img[src*="logo-vihintoh.jpg"],
+img[src*="jci-fauteuil-blanc.jpg"],
+img[src*="terrain-don-sang.jpg"],
+img[src*="terrain-yello-care.jpg"],
+img[src*="terrain-16-jours-activisme.jpg"],
+.carte-certificat .cadre-media img {
+  aspect-ratio: auto;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--blanc);
+}
+
+img[src*="oriling-banniere.jpg"] {
+  max-height: none;
+  padding: 4px;
+}
+
+img[src*="ambassadrice-crystal.jpg"],
+img[src*="logo-vihintoh.jpg"] {
+  max-height: 220px;
+  padding: 12px;
+}
+
+img[src*="rotaract-flyer.jpg"],
+img[src*="jci-fauteuil-blanc.jpg"],
+img[src*="terrain-yello-care.jpg"],
+img[src*="terrain-16-jours-activisme.jpg"] {
+  max-height: 360px;
+  padding: 6px;
+}
+
+img[src*="terrain-don-sang.jpg"] {
+  max-height: 480px;
+  padding: 6px;
+}
+
+.carte-certificat .cadre-media img {
+  max-height: 180px;
+  padding: 4px;
+}
+
+/* --- Section Contact --- */
+.grille-contact {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+}
+
+.carte-coordonnees {
+  background: linear-gradient(155deg, var(--prune-profond) 0%, #561D35 100%);
+  color: var(--fond-creme-rose);
+  padding: 34px;
+  border-radius: 18px;
+  border-top: 4px solid var(--rose-clair);
+  box-shadow: var(--ombre-chic);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carte-coordonnees h3 {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  color: var(--blanc);
+  margin-bottom: 24px;
+}
+
+.liste-contact {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.liste-contact strong {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--rose-clair);
+  margin-bottom: 2px;
+}
+
+.liste-contact a,
+.liste-contact span {
+  color: var(--fond-creme-rose);
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.liste-contact a {
+  text-decoration: underline;
+}
+
+.bouton-clair {
+  background-color: var(--rose-clair);
+  color: var(--prune-profond);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.bouton-clair:hover {
+  background-color: var(--fond-creme-rose);
+}
+
+.message-copie {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--rose-clair);
+}
+
+/* Formulaire */
+.formulaire-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.champ-formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.champ-formulaire label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--prune-profond);
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--bordure-rose);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--prune-profond);
+  background-color: var(--fond-creme-rose);
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+  outline: 2px solid var(--rose-chic);
+  border-color: transparent;
+}
+
+.statut-formulaire {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--rose-chic);
+}
+
+/* --- Pied de page --- */
+.pied-de-page {
+  background-color: #22101A;
+  color: var(--fond-blush);
+  padding: 40px 24px 26px;
+}
+
+.conteneur-footer {
+  max-width: 1140px;
+  margin: 0 auto 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-marque strong {
+  display: block;
+  font-family: Georgia, serif;
+  color: var(--blanc);
+  font-size: 1.05rem;
+}
+
+.footer-marque span {
+  font-size: 0.88rem;
+  color: var(--rose-clair);
+}
+
+.footer-liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-liens a {
+  color: var(--fond-creme-rose);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.footer-liens a:hover {
+  color: var(--rose-clair);
+}
+
+.copyright {
+  max-width: 1140px;
+  margin: 0 auto;
+  font-size: 0.86rem;
+  color: var(--rose-clair);
+}
+
+/* --- Adaptation tablette et téléphone --- */
+@media (max-width: 960px) {
+  .carte-certificat {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .bandeau-univers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .univers-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+    padding-bottom: 12px;
+  }
+
+  .univers-item:nth-last-child(-n+2) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .grille-trois-colonnes,
+  .grille-media-triple,
+  .oriling-contenu {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bouton-menu {
+    display: block;
+  }
+
+  .liens-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--fond-creme-rose);
+    border-bottom: 1px solid var(--bordure-rose);
+    padding: 20px 24px;
+    gap: 16px;
+  }
+
+  .liens-menu.actif {
+    display: flex;
+  }
+
+  .accueil {
+    padding: 36px 20px 40px;
+  }
+
+  .conteneur-accueil {
+    flex-direction: column-reverse;
+    gap: 32px;
+  }
+
+  .accueil-texte h1 {
+    font-size: 2rem;
+  }
+
+  .cadre-photo {
+    max-width: 260px;
+  }
+
+  .placeholder-portrait {
+    min-height: 260px;
+  }
+
+  .bandeau-univers,
+  .grille-deux-colonnes,
+  .grille-projets,
+  .grille-contact,
+  .grille-media-double {
+    grid-template-columns: 1fr;
+  }
+
+  .univers-item:nth-last-child(2) {
+    border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+    padding-bottom: 12px;
+  }
+
+  .projet-vedette,
+  .projet-laureat {
+    grid-column: auto;
+  }
+
+  .section {
+    padding: 58px 20px;
+  }
+
+  .titre-section {
+    font-size: 1.8rem;
+  }
+
+  .carte,
+  .carte-coordonnees {
+    padding: 24px;
+  }
+
+  .cadre-media img {
+    max-height: 360px;
+  }
+
+  img[src*="terrain-don-sang.jpg"] {
+    max-height: 420px;
+  }
+}
+
+/* =====================================================================
+   Intégration finale des images : photos entières (sans rognage),
+   cadres adaptés au format de chaque image, aucun grand vide.
+   ===================================================================== */
+
+/* Photo de profil : format réel, sans découpe */
+.cadre-photo img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Toutes les photos gardent leur proportion d'origine */
+.cadre-media img {
+  aspect-ratio: auto;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Galeries : photos de même hauteur, largeur proportionnelle à leur format */
+.grille-media-double,
+.grille-media-triple {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.grille-media-double > .cadre-media,
+.grille-media-triple > .cadre-media {
+  flex: var(--r, 1) 1 0%;
+  min-width: 0;
+}
+
+.cadre-media:has(> img[src$="ambassadrice-caihong.jpg"]) { --r: 0.720; }
+.cadre-media:has(> img[src$="caihong-contrat.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="club-anglais-bureau.jpg"]) { --r: 0.899; }
+.cadre-media:has(> img[src$="club-anglais.jpg"]) { --r: 0.633; }
+.cadre-media:has(> img[src$="crystal-diplomes-groupe.jpg"]) { --r: 1.637; }
+.cadre-media:has(> img[src$="crystal-diplomes-lancer.jpg"]) { --r: 1.024; }
+.cadre-media:has(> img[src$="jci-fauteuil-blanc.jpg"]) { --r: 1.282; }
+.cadre-media:has(> img[src$="jci.jpg"]) { --r: 0.733; }
+.cadre-media:has(> img[src$="labo.jpg"]) { --r: 0.766; }
+.cadre-media:has(> img[src$="openlabs-culture.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="openlabs-trio.jpg"]) { --r: 1.000; }
+.cadre-media:has(> img[src$="soe-assana.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="soe-echanges.jpg"]) { --r: 1.506; }
+.cadre-media:has(> img[src$="soe-groupe.jpg"]) { --r: 1.500; }
+.cadre-media:has(> img[src$="uefc-portrait.jpg"]) { --r: 0.667; }
+.cadre-media:has(> img[src$="uefc-rencontre.jpg"]) { --r: 1.249; }
+.cadre-media:has(> img[src$="uefc.jpg"]) { --r: 0.667; }
+
+/* Photo seule du laboratoire */
+.illustration-labo-solo {
+  display: block;
+}
+
+.illustration-labo-solo .cadre-media {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+/* Photo seule dans une carte à deux colonnes (Luxopuncture) */
+.carte-projet > div > .cadre-media.media-carte {
+  background-color: var(--fond-creme-rose);
+  text-align: center;
+}
+
+.carte-projet > div > .cadre-media.media-carte img[src*="luxopuncture.jpg"] {
+  width: auto;
+  max-width: 100%;
+  max-height: 280px;
+  margin: 0 auto;
+}
+
+/* Club d'anglais : galerie centrée pour équilibrer la carte voisine */
+.carte-projet .grille-media-double:has(img[src$="club-anglais.jpg"]) {
+  max-width: 410px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Galerie OpenLabs : hauteur maîtrisée sur la carte pleine largeur */
+.media-laureat {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Cartes pleine largeur : photo à gauche, texte à droite, centrés verticalement */
+.projet-large {
+  grid-column: 1 / -1;
+}
+
+.contenu-split {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 20px;
+}
+
+.contenu-split > .media-carte {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+  max-width: 46%;
+}
+
+.contenu-split > .grille-media-double {
+  flex: 0 0 470px;
+  max-width: 48%;
+  gap: 12px;
+}
+
+.contenu-split .grille-media-double img {
+  width: 100%;
+  height: auto;
+}
+
+.contenu-split img {
+  width: auto;
+  height: 300px;
+  max-width: 100%;
+}
+
+.contenu-split img[src*="logo-vihintoh.jpg"] {
+  height: 190px;
+  padding: 10px;
+  background-color: var(--blanc);
+}
+
+.contenu-split img[src*="rotaract-flyer.jpg"] {
+  height: 310px;
+  padding: 0;
+}
+
+.contenu-split img[src*="speak-american-english.jpg"] {
+  height: 320px;
+}
+
+.texte-split {
+  flex: 1;
+  min-width: 0;
+}
+
+.texte-split p {
+  margin-bottom: 0;
+}
+
+/* Cartes larges avec visuel à gauche (Legal Summit, Modèle Photo) */
+.oriling-contenu.contenu-portrait {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.oriling-contenu.contenu-portrait .oriling-visuel {
+  justify-self: start;
+}
+
+.oriling-contenu.contenu-portrait .oriling-visuel img {
+  width: auto;
+  height: 360px;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+}
+
+/* Aventures : quatre cartes, photos entières au format portrait */
+.grille-aventures {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.grille-aventures .carte-aventure {
+  padding: 14px;
+  gap: 12px;
+}
+
+.grille-aventures .aventure-contenu h4 {
+  font-size: 1.05rem;
+}
+
+.grille-aventures .aventure-contenu p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+/* Actions de terrain : cadres de même hauteur, visuel complet centré */
+.carte-terrain .cadre-media {
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--fond-creme-rose);
+}
+
+.carte-terrain .cadre-media img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 0;
+  background-color: transparent;
+}
+
+/* Certificats : vignettes plus lisibles, dernier certificat sur toute la largeur */
+.carte-certificat {
+  grid-template-columns: 200px 1fr;
+}
+
+.carte-certificat .cadre-media img {
+  max-height: none;
+  padding: 0;
+}
+
+.grille-deux-colonnes > .carte-certificat:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.grille-certificats-badges {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* --- Adaptations écrans moyens et petits --- */
+@media (max-width: 1000px) {
+  .grille-aventures {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .oriling-contenu.contenu-portrait {
+    grid-template-columns: 1fr;
+  }
+
+  .oriling-contenu.contenu-portrait .oriling-visuel {
+    justify-self: center;
+  }
+
+  .oriling-contenu.contenu-portrait .oriling-visuel img {
+    height: auto;
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 960px) {
+  .carte-certificat {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .projet-large {
+    grid-column: auto;
+  }
+
+  .contenu-split {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .contenu-split > .media-carte {
+    max-width: 100%;
+    align-self: center;
+  }
+
+  .contenu-split > .grille-media-double {
+    align-self: stretch;
+  }
+
+  .contenu-split > .grille-media-double {
+    flex: 0 0 auto;
+    max-width: 100%;
+  }
+
+  .contenu-split img {
+    height: auto;
+    max-height: 420px;
+  }
+
+  .contenu-split .grille-media-double img {
+    max-height: none;
+  }
+
+  .grille-media-triple {
+    flex-direction: column;
+  }
+
+  .grille-media-triple > .cadre-media {
+    flex: none;
+    width: 100%;
+  }
+
+  .carte-terrain .cadre-media {
+    height: 340px;
+  }
+}
+
+@media (max-width: 560px) {
+  .grille-aventures {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Ajouts : formation HLEMI et immersion commerciale 2016 --- */
+.cadre-media:has(> img[src$="formation-hlemi-participants.jpg"]) { --r: 1.333; }
+.cadre-media:has(> img[src$="formation-hlemi-formateur.jpg"]) { --r: 0.750; }
+
+.contenu-split > .grille-media-double:has(img[src$="formation-hlemi-participants.jpg"]) {
+  flex-basis: 540px;
+  max-width: 52%;
+}
+
+.texte-split p + p {
+  margin-top: 12px;
+}
+
+.frise-chronologique li p + p {
+  margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+  .contenu-split > .grille-media-double:has(img[src$="formation-hlemi-participants.jpg"]) {
+    flex-basis: auto;
+    max-width: 100%;
+  }
+}
+
+
+/* --- Accessibilité & finitions pro --- */
+.lien-evitement {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+
+.lien-evitement:focus {
+  top: 12px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--rose-satin);
+  outline-offset: 3px;
+}
+
+/* Respect des utilisateurs qui désactivent les animations */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .js .section-animee { opacity: 1; transform: none; }
+}
+
+/* Impression propre (CV / PDF) */
+@media print {
+  .entete, .bouton-menu, .filtres-projets, .lien-evitement { display: none !important; }
+  .js .section-animee { opacity: 1 !important; transform: none !important; }
+  body { background: #fff; }
+  .carte-projet { break-inside: avoid; }
+}
+
+/* ==========================================================
+   Carrousels de cartes (attestations, aventures, terrain)
+   ========================================================== */
+.carrousel {
+  position: relative;
+  margin-top: 10px;
+}
+
+.carrousel-entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.carrousel-compteur {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--texte-secondaire);
+  letter-spacing: 0.4px;
+}
+
+.carrousel-compteur strong {
+  font-size: 1.35rem;
+  color: var(--rose-chic);
+}
+
+.carrousel-boutons {
+  display: flex;
+  gap: 8px;
+}
+
+.carrousel-bouton {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--rose-satin);
+  background-color: var(--blanc);
+  color: var(--rose-chic);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.carrousel-bouton:hover:not(:disabled) {
+  background-color: var(--rose-chic);
+  border-color: var(--rose-chic);
+  color: var(--blanc);
+  transform: scale(1.06);
+}
+
+.carrousel-bouton:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.carrousel-piste {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 4px 22px;
+  margin: 0 -4px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scroll-padding-left: 4px;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.carrousel-piste::-webkit-scrollbar {
+  display: none;
+}
+
+.carrousel-piste.glisse {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  user-select: none;
+}
+
+.carrousel-piste:focus-visible {
+  outline: 3px solid var(--rose-satin);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+
+.carrousel-piste > .carte {
+  flex: 0 0 auto;
+  width: min(340px, 82vw);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carrousel-piste > .carte:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(158, 59, 90, 0.16);
+}
+
+.carrousel-progression {
+  height: 4px;
+  background-color: var(--bordure-rose);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.carrousel-progression span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--rose-satin), var(--rose-chic));
+  border-radius: 4px;
+  transition: width 0.15s linear;
+}
+
+.carrousel.tient-en-entier .carrousel-entete,
+.carrousel.tient-en-entier .carrousel-progression {
+  display: none;
+}
+
+.indice-glisser {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--rose-chic);
+}
+
+/* Attestations : visuel en haut, texte dessous, hauteur régulière */
+.carrousel-certificats .carte-certificat {
+  width: min(360px, 84vw);
+  padding: 16px;
+  gap: 14px;
+  grid-template-columns: none;
+}
+
+.carrousel-certificats .carte-certificat .cadre-media {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blanc);
+}
+
+.carrousel-certificats .carte-certificat .cadre-media img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  padding: 4px;
+  object-fit: contain;
+}
+
+.carrousel-certificats .carte-certificat-badge {
+  width: min(360px, 84vw);
+  justify-content: center;
+  background: linear-gradient(160deg, var(--blanc) 0%, var(--fond-blush) 100%);
+  border-top: 4px solid var(--rose-satin);
+}
+
+/* Aventures */
+.carrousel-aventures .carte-aventure {
+  width: min(290px, 80vw);
+  padding: 14px;
+  gap: 12px;
+}
+
+.carrousel-aventures .aventure-contenu h4 {
+  font-size: 1.05rem;
+}
+
+.carrousel-aventures .aventure-contenu p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* Actions de terrain */
+.carrousel-terrain .carte-terrain {
+  width: min(330px, 82vw);
+}
+
+/* Photos cliquables */
+.cadre-media img {
+  cursor: zoom-in;
+}
+
+/* ==========================================================
+   Visionneuse photo (agrandissement au clic)
+   ========================================================== */
+html.visionneuse-ouverte {
+  overflow: hidden;
+}
+
+.visionneuse {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 16px;
+  border: none;
+  background: transparent;
+  color: var(--blanc);
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.visionneuse[open] {
+  display: flex;
+}
+
+.visionneuse::backdrop {
+  background-color: rgba(46, 24, 36, 0.9);
+  backdrop-filter: blur(5px);
+}
+
+.visionneuse figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.visionneuse img {
+  max-width: min(92vw, 1100px);
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background-color: var(--blanc);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  cursor: default;
+}
+
+.visionneuse figcaption {
+  max-width: min(90vw, 720px);
+  text-align: center;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--fond-blush);
+}
+
+.visionneuse-compteur {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--rose-clair);
+}
+
+.visionneuse-fermer,
+.visionneuse-nav {
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--blanc);
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  flex: 0 0 auto;
+  transition: background-color 0.2s ease;
+}
+
+.visionneuse-fermer:hover,
+.visionneuse-nav:hover {
+  background-color: var(--rose-chic);
+}
+
+.visionneuse-fermer {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  font-size: 1.7rem;
+}
+
+/* ==========================================================
+   Barre de progression et bouton « retour en haut »
+   ========================================================== */
+.progression-defilement {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 1001;
+  background: linear-gradient(90deg, var(--rose-satin), var(--rose-chic), var(--rose-fonce));
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+.retour-haut {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 900;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  font-size: 1.3rem;
+  box-shadow: 0 10px 24px rgba(158, 59, 90, 0.35);
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+}
+
+.retour-haut.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.retour-haut:hover {
+  background-color: var(--rose-fonce);
+}
+
+@media (max-width: 600px) {
+  .carrousel-bouton {
+    width: 40px;
+    height: 40px;
+  }
+
+  .visionneuse {
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .visionneuse-nav {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media print {
+  .carrousel-piste {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .carrousel-entete,
+  .carrousel-progression,
+  .retour-haut,
+  .progression-defilement,
+  .visionneuse {
+    display: none !important;
+  }
+}
+
+/* ==========================================================
+   Défilé horizontal épinglé (parcours, expériences, attestations…)
+   Le défilement vertical de la page fait avancer les cartes
+   le long d'une courbe numérotée. Sur mobile ou si l'animation
+   est réduite : simple balayage au doigt, même présentation.
+   ========================================================== */
+.grille-defiles {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.grille-defiles > .carte-defile {
+  padding: 30px 0 10px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.grille-defiles > .carte-defile > .entete-carte {
+  padding: 0 4px;
+}
+
+.defile {
+  --haut-entete: 76px;
+  position: relative;
+  margin: 4px 0 8px;
+}
+
+.d-scene {
+  position: sticky;
+  top: calc(var(--haut-entete) + 8px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.defile.natif .d-scene { position: static; }
+
+.d-entete {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.d-compteur {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--texte-secondaire);
+}
+
+.d-compteur strong {
+  font-size: 1.5rem;
+  color: var(--rose-chic);
+}
+
+.d-indice {
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--rose-chic);
+}
+
+.d-vue {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 14px;
+}
+
+.defile.natif .d-vue {
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-left: 30px;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.defile.natif .d-vue::-webkit-scrollbar { display: none; }
+
+.d-rail {
+  position: relative;
+  width: max-content;
+  padding: 0 40px 0 30px;
+  will-change: transform;
+}
+
+.d-vague {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 110px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.d-trace-fond {
+  fill: none;
+  stroke: var(--rose-satin);
+  stroke-width: 2;
+  stroke-dasharray: 2 7;
+  stroke-linecap: round;
+}
+
+.d-trace {
+  fill: none;
+  stroke: url(#d-degrade);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+
+.d-tige {
+  stroke: var(--rose-satin);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+  transition: stroke 0.3s ease;
+}
+
+.d-noeud circle {
+  fill: var(--blanc);
+  stroke: var(--c, var(--rose-chic));
+  stroke-width: 2.5;
+  transition: fill 0.3s ease, r 0.3s ease;
+}
+
+.d-noeud text {
+  font: 700 12px Inter, system-ui, sans-serif;
+  fill: var(--prune-profond);
+  text-anchor: middle;
+  dominant-baseline: central;
+  transition: fill 0.3s ease;
+}
+
+.d-noeud.actif circle { fill: var(--c, var(--rose-chic)); r: 16; }
+.d-noeud.actif text { fill: var(--t, #fff); }
+.d-noeud.actif .d-tige { stroke: var(--c, var(--rose-chic)); }
+
+.d-piste {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  padding-top: 112px;
+}
+
+.d-item {
+  flex: 0 0 auto;
+  width: min(330px, 80vw);
+  display: flex;
+  scroll-snap-align: start;
+}
+
+.d-item > .carte,
+.d-texte {
+  flex: 1;
+  width: auto;
+}
+
+.d-texte {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px 22px 24px;
+  border-radius: 18px;
+  background: var(--c, var(--rose-chic));
+  color: var(--t, #fff);
+  box-shadow: 0 14px 30px rgba(46, 24, 36, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.d-texte:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 40px rgba(46, 24, 36, 0.2);
+}
+
+.d-etiquette {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.d-texte h4 {
+  font-family: Georgia, serif;
+  font-size: 1.08rem;
+  line-height: 1.3;
+  color: inherit;
+}
+
+.d-texte h4::after {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 2px;
+  margin-top: 10px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.d-texte p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: inherit;
+  opacity: 0.92;
+}
+
+.d-item > .carte {
+  border-top: 4px solid var(--c, var(--rose-chic));
+  display: flex;
+  flex-direction: column;
+}
+
+.d-item > .carte.carte-certificat,
+.d-item > .carte.carte-aventure,
+.d-item > .carte.carte-terrain { width: auto; }
+
+.d-item .cadre-media img { max-height: 230px; }
+
+/* Photo d'illustration insérée comme première étape */
+.d-item > .illustration-labo-grille {
+  margin: 0;
+  width: 100%;
+}
+.d-item > .illustration-labo-grille .cadre-media { height: 100%; }
+.d-item > .illustration-labo-grille .cadre-media img {
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
+}
+
+.d-item:nth-child(6n+1) { --c: #9E3B5A; --t: #fff; }
+.d-item:nth-child(6n+2) { --c: #2E1824; --t: #fff; }
+.d-item:nth-child(6n+3) { --c: #C9923B; --t: #2E1824; }
+.d-item:nth-child(6n+4) { --c: #3E6B5E; --t: #fff; }
+.d-item:nth-child(6n+5) { --c: #D88FA3; --t: #2E1824; }
+.d-item:nth-child(6n+6) { --c: #7D2944; --t: #fff; }
+
+.d-barre {
+  height: 4px;
+  margin: 0 4px;
+  background: var(--bordure-rose);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.d-barre span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--rose-satin), var(--rose-chic));
+}
+
+@media (max-width: 820px) {
+  .d-indice { font-size: 0.78rem; }
+  .grille-defiles > .carte { padding-top: 18px; }
+}
+
+@media print {
+  .defile { display: none !important; }
+  [data-defile][hidden] { display: block !important; }
+}
+
+/* Réglages d'équilibre du défilé */
+.defile.defile-texte .d-piste { align-items: flex-start; }
+.defile:not(.natif) .d-vue {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28px, #000 calc(100% - 40px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 28px, #000 calc(100% - 40px), transparent 100%);
+}
+.defile .carte-certificat .cadre-media { height: 160px; }
+.defile .carte-certificat { padding: 14px; gap: 10px; }
+.defile .d-item .cadre-media img { max-height: 190px; }
+.defile .carte-certificat .cadre-media img { max-height: none; }
+.defile .carte-aventure .cadre-media img { max-height: 200px; }
+
+/* ==========================================================
+   Projets & missions : cartes empilées à l'écran
+   Chaque carte se fixe en haut, la suivante glisse par-dessus.
+   ========================================================== */
+.pile-projets.pile {
+  display: block;
+  max-width: 780px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+.pile-suivi {
+  position: sticky;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 34px;
+  margin-bottom: 14px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(253, 248, 250, 0.94);
+  border: 1px solid var(--bordure-rose);
+  backdrop-filter: blur(6px);
+}
+
+.pile-compteur {
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  color: var(--texte-secondaire);
+  white-space: nowrap;
+}
+.pile-compteur strong { font-size: 1.1rem; color: var(--rose-chic); }
+
+.pile-segments {
+  flex: 1;
+  display: flex;
+  gap: 3px;
+}
+.pile-segments i {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--bordure-rose);
+  transition: background-color 0.25s ease;
+}
+.pile-segments i.on { background: var(--c, var(--rose-chic)); }
+
+.pile-projets.pile > .carte-projet {
+  position: sticky;
+  margin-bottom: 36px;
+  border-top: 6px solid var(--c, var(--rose-chic));
+  box-shadow: 0 -10px 30px rgba(46, 24, 36, 0.14), var(--ombre-chic);
+  transition: none;
+}
+
+.pile-projets.pile > .carte-projet:hover { transform: none; }
+
+.pile-projets.pile > .carte-projet:nth-of-type(6n+1) { --c: #9E3B5A; }
+.pile-projets.pile > .carte-projet:nth-of-type(6n+2) { --c: #2E1824; }
+.pile-projets.pile > .carte-projet:nth-of-type(6n+3) { --c: #C9923B; }
+.pile-projets.pile > .carte-projet:nth-of-type(6n+4) { --c: #3E6B5E; }
+.pile-projets.pile > .carte-projet:nth-of-type(6n+5) { --c: #D88FA3; }
+.pile-projets.pile > .carte-projet:nth-of-type(6n+6) { --c: #7D2944; }
+
+@media print {
+  .pile-projets.pile > .carte-projet { position: static !important; }
+  .pile-suivi { display: none; }
+}
+
+.pile-projets { margin-bottom: 26px; }
+
+/* Projet 6 seul sur sa ligne : centré, même taille qu'avant */
+.projet-seul {
+  grid-column: 1 / -1;
+  width: calc(50% - 13px);
+  justify-self: center;
+}
+@media (max-width: 900px) {
+  .projet-seul { width: 100%; }
+}
+
+/* Téléphones : mêmes cartes, plus compactes pour tenir dans l'écran pendant le défilement */
+@media (max-width: 820px) {
+  .d-piste { padding-top: 84px; gap: 16px; }
+  .d-vague { height: 82px; }
+  .d-item { width: 84vw; }
+  .d-vue { padding-bottom: 8px; }
+  .defile .carte-certificat { padding: 12px; gap: 8px; }
+  .defile .carte-certificat .cadre-media { height: 120px; }
+  .defile .carte-certificat .titre-media { font-size: 0.95rem; margin: 8px 0 4px; }
+  .defile .carte-certificat .description-media { font-size: 0.8rem; line-height: 1.4; }
+  .d-texte { padding: 18px; }
+  .d-entete { min-height: 28px; }
+}
+
+@media (max-width: 820px) {
+  .d-rail { padding-left: 16px; }
+  .defile:not(.natif) .d-vue {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 24px), transparent 100%);
+  }
+}
